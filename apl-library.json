@@ -1,20 +1,20 @@
 {
-  "name": "pyhocon",
-  "package": "pyhocon",
-  "version": "1.0.0",
-  "title": "مكتبة pyhocon — مكتبة pyhocon للغة APL للغة APL",
-  "description": "مكتبة pyhocon للغة APL. كلمات عربية للغة APL تلف حزمة pyhocon.",
-  "entry": "pyhocon_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "pyhocon"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "pyhocon"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-pyhocon"
+ "name": "pyhocon",
+ "package": "pyhocon",
+ "version": "1.0.0",
+ "title": "مكتبة pyhocon للغة APL",
+ "description": "مكتبة pyhocon للغة APL. كلمات عربية للغة APL تلف حزمة pyhocon.",
+ "entry": "pyhocon_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "pyhocon"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "pyhocon"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-pyhocon"
 }
