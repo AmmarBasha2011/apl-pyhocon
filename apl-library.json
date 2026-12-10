@@ -3,7 +3,7 @@
  "package": "pyhocon",
  "version": "1.0.0",
  "title": "مكتبة pyhocon للغة APL",
- "description": "مكتبة pyhocon للغة APL. كلمات عربية للغة APL تلف حزمة pyhocon.",
+ "description": "تحليل صيغة HOCON الإعدادية بأسماء عربية: الشجرة والاستبدال والتحويل.",
  "entry": "pyhocon_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
